@@ -1,0 +1,8 @@
+{
+  "name": "Chronos AI: Daily Architect",
+  "description": "A sophisticated AI-powered day planner that helps you organize your schedule from sunrise to sunset with smart task suggestions and productivity insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
